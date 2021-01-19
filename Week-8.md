@@ -1,6 +1,6 @@
 ## Table of Contents
 - [Treehouse courses due this week](#Treehouse-courses-due-this-week)
-- [Treehouse courses due by next class](#Treehouse-courses-due-by-next-class)
+- [Optional Treehouse Courses](#Optional-Treehouse-Courses)
 
 ## Treehouse courses due this week
 
