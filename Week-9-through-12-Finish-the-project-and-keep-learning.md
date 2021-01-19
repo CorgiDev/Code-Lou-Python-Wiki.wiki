@@ -13,7 +13,8 @@
 
 ## Optional Treehouse Courses
 
-- []()
+- [PyCharm](https://teamtreehouse.com/library/pycharm)
+- [Using Databases in Python](https://teamtreehouse.com/library/using-databases-in-python)
 
 ## Additional Recommended Courses
 
